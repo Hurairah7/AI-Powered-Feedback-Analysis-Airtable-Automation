@@ -1,0 +1,2 @@
+# AI-Powered-Feedback-Analysis-Airtable-Automation
+Built a feedback workflow with n8n and Airtable. It evaluates customer ratings using Switch nodes and updates records based on predefined rules. This automation organizes feedback, categorizes responses, and keeps records up to date. A personal project demonstrating workflow automation, conditional logic, Airtable integration, and data management!!
